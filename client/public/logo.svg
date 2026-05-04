@@ -1,0 +1,17 @@
+<svg width="400" height="80" viewBox="0 0 400 80" xmlns="http://www.w3.org/2000/svg">
+  <title>URLshorter logo</title>
+  <!-- Icon badge: dark charcoal -->
+  <rect x="0" y="4" width="72" height="72" rx="16" fill="#444441"/>
+  <!-- Chain link left -->
+  <rect x="12" y="31" width="24" height="14" rx="7" fill="none" stroke="#D3D1C7" stroke-width="2.8"/>
+  <!-- Chain link right -->
+  <rect x="28" y="31" width="24" height="14" rx="7" fill="none" stroke="#D3D1C7" stroke-width="2.8"/>
+  <!-- Arrow -->
+  <line x1="14" y1="54" x2="60" y2="54" stroke="white" stroke-width="2.2" stroke-linecap="round"/>
+  <polyline points="54,50 60,54 54,58" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Short bar -->
+  <rect x="26" y="48" width="18" height="2.5" rx="1.2" fill="rgba(255,255,255,0.3)"/>
+  <!-- Wordmark: URL in charcoal, shorter in mid-gray -->
+  <text x="88" y="48" font-family="system-ui, -apple-system, sans-serif" font-size="34px" font-weight="500" fill="#2C2C2A">URL<tspan fill="#5F5E5A">shorter</tspan></text>
+  <text x="88" y="67" font-family="system-ui, -apple-system, sans-serif" font-size="13px" font-weight="400" fill="#888780">Short links. Fast.</text>
+</svg>

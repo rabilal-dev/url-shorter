@@ -1,0 +1,7 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <title>URLshorter favicon</title>
+  <rect width="64" height="64" rx="14" fill="#444441"/>
+  <text x="32" y="46" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="40px" font-weight="500" fill="#F1EFE8">U</text>
+  <line x1="18" y1="55" x2="46" y2="55" stroke="rgba(255,255,255,0.35)" stroke-width="2" stroke-linecap="round"/>
+  <polyline points="41,52 46,55 41,58" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
